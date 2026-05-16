@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Your other CSS below */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* If you have lines like this, Tailwind now knows what 'bg-white' is */
+.my-custom-class {
+  @apply bg-white; 
+}
+
+

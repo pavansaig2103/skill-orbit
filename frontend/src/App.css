@@ -1,0 +1,6 @@
+@reference "./index.css";
+
+/* Now you can use Tailwind utilities here */
+.card {
+  @apply bg-white shadow-md;
+}
